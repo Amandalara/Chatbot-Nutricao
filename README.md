@@ -1,4 +1,4 @@
-# [ NOME ] — PRD v0.1 (Rascunho)
+# [ MIGRAR ] — PRD v0.1 (Rascunho)
 
 > **Status:** Em elaboração | **Versão:** 0.1 | **Data:** 30/03/2026
 
